@@ -1,0 +1,50 @@
+body{
+	font-family: calibri;
+}
+
+.grid{
+	display: grid;
+	grid-template-columns: 50px 50px 50px 50px;
+	justify-content: center;
+	grid-row-gap: 5px;
+	grid-column-gap: 5px;
+}
+
+
+button{
+	height: 50px;
+	font-size: 20px;
+	border-radius: 10px;
+	background: #ff4800;
+	color: white;
+}
+
+button:hover{
+	height: 50px;
+	font-size: 20px;
+	border-radius: 10px;
+	background: #2c4d43;
+	color: white;
+}
+
+#display{
+	height: 30px;
+	width: 200px;
+	padding: 5px;
+	background: #00020e;
+	color: green;
+	font-size: 24px;
+	border: 8px solid rgb(61, 60, 60);
+	border-radius: 5px;
+	text-align: right;
+}
+.e{
+	background-color: aqua;
+	color: #000;
+}
+.t{
+	background-color: rgb(217, 255, 0);
+}
+.g{
+	background-color: blueviolet;
+}
